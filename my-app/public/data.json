@@ -1,0 +1,8 @@
+[
+  { "id": 1, "text": "Set up the Vite project", "done": true },
+  { "id": 2, "text": "Build the static layout", "done": true },
+  { "id": 3, "text": "Load items from JSON", "done": false },
+  { "id": 4, "text": "Split items into two columns", "done": false },
+  { "id": 5, "text": "Add a button to mark items complete", "done": false },
+  { "id": 6, "text": "Add and delete items", "done": false }
+]
