@@ -1,0 +1,48 @@
+# Logical Steps to making the Todo App
+
+## Step 1: Project scaffold + static shell
+
+- Vite + React project already created, and dev is server running
+- Hardcoded JSX layout: title, input box (non-functional), "To-Do" and "Complete" column headers, no logic yet
+- Goal: see something on screen, get comfortable with the dev loop (edit → save → see change)
+
+## Step 2: Static data rendering
+
+- Create data.json with a handful of sample to-do items ({ id, text, done })
+- Load it with useState + useEffect on mount
+- .map() over the array to render items into a single list (not yet split into columns)
+- Goal: understand state as "the data that drives what's on screen," and list rendering
+
+## Step 3: Split into two columns via filtering
+
+- Derive two filtered arrays from the one items state (done vs not) — calculated directly during render, not with a second useEffect
+- Render each filtered array under its respective column
+- Goal: reinforce that columns are a view of one dataset, not separate storage
+
+## Step 4: Mark item complete/incomplete
+
+- Add a button/checkbox per item
+- onClick handler updates that item's done field in state (immutably — new array, not mutating in place)
+- Item visually jumps to the other column automatically because of Step 3's filtering
+- Goal: first real interactivity — event handlers + state updates causing re-render
+
+## Step 5: Add new items
+
+- Controlled input (useState tied to the text field's value)
+- Add button (or Enter key) appends a new item object to state
+- Clear input after adding
+- Goal: controlled forms, the "add to array" state pattern
+
+## Step 6: Delete items
+
+- Delete button per item, removes it from state array (filter it out)
+- Goal: the "remove from array" state pattern — completes the CRUD trio (create/update/delete) you have now touched in miniature
+
+## Step 7: Polish/empty states (optional, time permitting)
+
+- Conditional rendering: "No items yet" message when a column is empty
+- Basic count per column ("3 items")
+- Goal: app is polished and working correctly
+
+## Notes
+Each step's `[[N]-step-name]-plan.md` would name the concept it's teaching, the specific file(s)/component(s) touched, and the acceptance criteria (what should work when it's done) — so Copilot's implementation stays scoped to that step rather than solving everything at once.
